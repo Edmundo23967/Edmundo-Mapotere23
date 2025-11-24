@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria</title>
+    <style>
+ body {
+            margin: 0 ;
+            background-color: #1e90ff; 
+            font-family: Arial, sans-serif;
+        }
+        nav {
+            background-color: #003d73; 
+            padding: 15px 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between; 
+            box-shadow: 0 2px 5px #000;
+            position: fixed; 
+            top: 0;          
+            width: 100%;     
+            z-index: 1000;
+        }
+        .logo-text {
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav ul li a:hover {
+            color: #87cefa; 
+        }
+    .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .item {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .item:hover {
+      transform: scale(1.08);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    }
+
+    .item img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .info {
+      padding: 15px;
+      text-align: center;
+    }
+     footer {
+        background-color: #023e8a;
+        border-radius: 3%;
+        color: white;
+        text-align: center;
+        padding: 15px 0;
+        position: relative;
+        bottom: 0;
+        width: 100%;
+      }
+      @media (max-width: 600px) {
+
+        nav {
+          flex-direction: column;
+          padding: 10px;
+          text-align: center;
+        }
+
+        nav ul {
+          flex-direction: column;
+          gap: 10px;
+        }
+
+        nav ul li a {
+          font-size: 16px;
+        }
+
+        .portfolio {
+          grid-template-columns: 1fr;
+        }
+
+        .item img {
+          height: 220px; 
+        }
+
+        video {
+          width: 100% !important;
+          height: auto !important;
+        }
+
+        h2 {
+          text-align: center;
+          font-size: 22px;
+        }
+      }
+  </style>
+</head>
+<body>
+    <nav>
+        <div class="logo-text">Edmundo Mapotere</div>
+
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="Curriculo.html">Curriculo</a></li>
+            <li><a href="Contactos.html">Contacto</a></li>
+            <br>
+        </ul>
+    </nav>
+
+    <h2>Minhas fotos</h2>
+  <div class="portfolio">
+    <div class="item">
+      <img src="imagem/foto 1.jpeg" alt="minha foto">
+    </div>
+    <div class="item">
+      <img src="imagem/foto 2.jpeg" alt="Projeto 2">
+    </div>
+    <div class="item">
+      <img src="imagem/foto 3.jpeg" alt="Projeto 3">
+    </div>
+  </div>
+
+  <h2>Formação</h2>
+  <div class="portfolio">
+    <div class="item">
+      <img src="imagem/foto1.1.jpeg" alt="Projeto 1">
+    </div>
+    <div class="item">
+      <img src="imagem/foto 1.2.jpeg" alt="Projeto 2">
+    </div>
+    <div class="item">
+      <img src="imagem/1.3.jpeg" alt="Projeto 3">
+    </div>
+  </div>
+
+  <h2>Musicas</h2>
+  <div class="portfolio">
+    <div class="item">
+      <img src="imagem/M1.jpeg" alt="Projeto 1">
+      <div class="info"><h3><audio controls>
+  <source src="Musica/Jaden  BYE (Official Visualizer).m4a" type="audio/mpeg"></audio></h3></div>
+    </div>
+
+    <div class="item">
+      <img src="imagem/M2.jpeg" alt="Projeto 2">
+      <div class="info"><h3><audio controls>
+  <source src="Musica/Ken_Carson_-_New.mp3" type="audio/mpeg"></audio></h3></div>
+    </div>
+
+    <div class="item">
+      <img src="imagem/M3.jpeg" alt="Projeto 3">
+      <div class="info"><h3><audio controls>
+  <source src="Musica/Playboi_Carti_-_Like_Weezy.mp3" type="audio/mpeg"></audio></h3></div>
+    </div>
+  </div>
+
+  <h2>Videos</h2>
+  <div class="portfolio">
+    <div class="item">
+<video width="450" height="360" controls>
+  <source src="video/v1.mp4" type="video/mp4"></video>
+    </div>
+
+      <div class="item">
+<video width="450" height="360" controls>
+  <source src="video/v2.mp4" type="video/mp4"></video>
+    </div>
+
+      <div class="item">
+<video width="450" height="360" controls>
+  <source src="video/v3.mp4" type="video/mp4"></video>
+    </div>
+  </div>
+   <footer>
+        <p>Desenvolvido por Edmundo Fernando © 2025 | Todos os direitos reservados</p>
+    </footer>
+  </body>
+</body>
+</html>

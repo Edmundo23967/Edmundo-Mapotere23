@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha pagina web</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #0077b6;
+    color: white;
+    text-align: center;
+    padding: 50px 0;
+}
+
+nav {
+    background-color: #00b4d8;
+    text-align: right;
+    border-radius: 15px;
+    padding: 15px;
+    position: fixed; 
+    top: 0;          
+    width: 100%;     
+    z-index: 1000;   
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+.logo-nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-nav img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid white;
+}
+
+.perfil {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%; 
+    object-fit: cover;
+    border: 3px solid aqua;
+    transition: 0.3s ease;
+    box-shadow: 0 3s 10px rgba(0, 255, 255, 0.4);
+}
+
+.perfil:hover {
+    transform: rotate(360deg) scale(1.2);
+    box-shadow: 
+        0 0 15px #0ff,
+        0 0 30px #0ff,
+        0 0 45px #0ff;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 50px;
+}
+
+main {
+    padding: 130px;
+    background-color: #ffffff;
+    margin: 20px;
+    border-radius: 15px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.photo {
+    border-radius: 10%;
+    border: 20px solid white;
+}
+
+.btn-social {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #007bff; 
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    font-family: 'Poppins', sans-serif;
+    margin: 8px;
+    transition: 0.3s ease;
+}
+
+.btn-social img {
+    width: 25px;
+    height: 25px;
+}
+
+.btn-social:hover {
+    background-color: #0056b3; 
+    transform: scale(1.05);
+}
+
+footer {
+    background-color: #023e8a;
+    border-radius: 3%;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+
+    nav {
+        text-align: center;
+        padding: 10px;
+        border-radius: 0;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 16px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 10px;
+    }
+
+    .perfil {
+        width: 200px;
+        height: 200px;
+        margin-top: 20px;
+    }
+
+    main {
+        padding: 20px;
+        margin: 10px;
+    }
+
+    .photo {
+        width: 100%;
+        height: auto;
+        float: none;
+        margin-bottom: 20px;
+    }
+
+    #sobre p {
+        font-size: 16px;
+        text-align: justify;
+    }
+
+    .btn-social {
+        width: 90%;
+        display: block;
+        margin: 10px auto;
+    }
+
+    footer {
+        border-radius: 0;
+        padding: 20px 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+
+  <div class="logo-nav">
+      <span style="color:white; font-weight:bold;">MAPOTERE</span>
+  </div>
+
+  <div>
+      <a href="#">Início</a>
+      <a href="#sobre">Sobre Mim</a>
+      <a href="Projeto.html">Projetos</a>
+      <a href="Galeria.html">Galeria</a>
+      <a href="Curriculo.html">Currículo</a>
+      <a href="Contactos.html">Contactos</a>
+  </div>
+
+</nav>
+
+<header>
+  <section class="hero">
+    <div class="text">
+      <h2>Olá, meu nome é</h2>
+      <h1>Edmundo Fernando Mapotere</h1>
+      <p>Estudante de programação web</p>
+    </div>
+
+    <div class="image">
+      <img src="imagem/perfil novo.jpeg"
+           alt="Foto de perfil"
+           class="perfil"
+           width="350"
+           height="350">
+    </div>
+  </section>
+</header>
+
+<main>
+  <section id="sobre">
+    <h2><u>SOBRE MIM</u></h2>
+
+    <p>
+      <img src="imagem/sobre.jpeg" align="left" alt="Minha foto" width="250" height="300" class="photo">
+    </p>
+
+    <p style="text-align: left;">
+      <big>
+        <br>
+        Tenho 20 anos e sou natural de Maputo, Moçambique.  
+        Atualmente, estou me formando como Técnico de Suporte Informático,
+        uma área que escolhi por interesse profundo pela tecnologia e pelo desejo de ajudar pessoas 
+        a resolverem problemas através de soluções digitais.  
+        Desde pequeno, sempre fui curioso e fascinado por computadores.  
+        Comecei desmontando aparelhos antigos em casa, e hoje me dedico a entender como 
+        sistemas funcionam, como se conectam e como podem ser otimizados.  
+        Sou uma pessoa organizada, comunicativa e com grande capacidade de adaptação.  
+        Nos meus tempos livres, gosto de explorar novas ferramentas tecnológicas, 
+        assistir a tutoriais, assistir um filme e ouvir música.
+      </big>
+    </p>
+
+  </section>      
+</main>
+
+<footer>
+  <a href="https://wa.me/qr/O7RGNS5NSYH6A1" class="btn-social">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg">
+    WhatsApp
+  </a>
+
+  <a href="https://www.facebook.com/edu.mapotere" class="btn-social">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png">
+    Facebook
+  </a>
+
+  <a href="https://www.instagram.com/edmundo_fernando023?igsh=MTk3OGdxZmluOW5jZw==" class="btn-social">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png">
+    Instagram
+  </a>
+
+  <p>Desenvolvido por Edmundo Fernando © 2025 </p>
+</footer>
+
+</body>
+</html>

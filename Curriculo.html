@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculo</title>
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #00c6ff, #0072ff, #001f3f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 130vh;
+}
+
+nav {
+    background-color: #003d73; 
+    padding: 15px 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    position: fixed;
+    left: 0px; 
+    top: 0;          
+    width: 100%;     
+    z-index: 1000;
+}
+
+.logo-text {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #87cefa;
+}
+
+.main-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding-top: 100px; 
+}
+
+.glass-card {
+    width: 75%;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 25px rgba(0,0,0,0.5);
+    color: #fff;
+    display: grid;
+    grid-template-columns: 30% 70%;
+    gap: 25px;
+}
+
+.left-side {
+    text-align: center;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #00eaff;
+    margin-bottom: 15px;
+}
+
+.name {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.role {
+    font-size: 16px;
+    opacity: 0.8;
+}
+
+.section-title {
+    margin-top: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border-bottom: 1px solid #00eaff;
+    padding-bottom: 5px;
+    text-align: left;
+}
+
+.left-info {
+    text-align: left;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+.right-side h2 {
+    border-left: 4px solid #00eaff;
+    padding-left: 10px;
+    margin-bottom: 10px;
+}
+
+.box {
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    border-left: 4px solid #00eaff;
+}
+@media (max-width: 600px) {
+
+    body {
+        padding-top: 120px;
+        min-height: auto;
+        align-items: flex-start;
+    }
+
+    nav {
+        padding: 12px 10px;
+    }
+
+    .logo-text {
+        font-size: 16px;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    .glass-card {
+        width: 90%;
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 20px;
+        gap: 10px;
+    }
+
+    .profile-img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .name {
+        font-size: 22px;
+    }
+
+    .role {
+        font-size: 14px;
+    }
+
+    .section-title {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .left-info {
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .right-side h2 {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .box {
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+ <nav>
+    <div class="logo-text">Edmundo Mapotere</div>
+
+    <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="Contactos.html">Contacto</a></li>
+        <li><a href="CV-Edmundo.docx">Baixar cv</a></li>
+        <br>
+    </ul>
+</nav>
+</header>
+
+<div class="glass-card">
+    <div class="left-side">
+        <img src="imagem/cc1.jpeg" class="profile-img" alt="Foto">
+
+        <div class="name">Edmundo Mapotere</div>
+        <div class="role">Técnico de Suporte Informático</div>
+
+        <div class="section-title">Contactos</div>
+        <div class="left-info">
+            • Email: fedmundo041@gmail.com <br>
+            • Telefone: +258 86 678 2657 <br>
+        </div>
+
+        <div class="section-title">Habilidades</div>
+        <div class="left-info">
+            • Redes de Computadores <br>
+            • Suporte Técnico <br>
+            • Manutenção de Hardware
+        </div>
+
+        <div class="section-title">Idiomas</div>
+        <div class="left-info">
+            • Português — Fluente <br>
+            • Inglês — Razoavel
+        </div>
+    </div>
+
+    <div class="right-side">
+
+        <h2>Perfil Profissional</h2>
+        <div class="box">
+            Profissional dedicado com experiência em redes e suporte técnico.
+            Capacidade de resolver problemas rapidamente e trabalhar sob pressão.
+        </div>
+
+        <h2>Experiência Profissional</h2>
+
+        <div class="box">
+            <strong>Secretariado Técnico da Administração Eleitoral-STAE</strong><br>
+            2023 -2024<br><br>
+            Trabalhei como Membro de Mesa de Voto
+        </div>
+
+        <div class="box">
+            <strong>Técnico de Suporte</strong><br>
+            2025<br><br>
+            Suporte ao utilizador, reparação de computadores e gestão de sistemas Windows.
+        </div>
+
+        <h2>Formação</h2>
+        <div class="box">
+            <strong> Atualmente estou me formando no Instituto de Transportes e Comunições</strong><br>
+            Curso de Tecnico de Suporte Informático
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
